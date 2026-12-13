@@ -1,0 +1,12 @@
+{
+  "name": "OpenReelClipper",
+  "slug": "openreelclipper",
+  "tagline": "Find the best clip moments in a long video transcript, with ffmpeg cut commands.",
+  "creator": "Sajidur",
+  "website": "https://alltoolfree.site",
+  "ebook": "https://growinsta.alltoolfree.site",
+  "related_page": "https://growinsta.alltoolfree.site",
+  "primary": "#7c3aed",
+  "accent": "#ede9fe",
+  "initials": "OR"
+}
